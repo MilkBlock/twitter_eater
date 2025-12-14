@@ -1,0 +1,5 @@
+{
+  "name": "Twitter AI Analyst",
+  "description": "A React application that searches Twitter using RapidAPI and generates a summary, heat score, and influencer analysis using DeepSeek AI.",
+  "requestFramePermissions": []
+}
